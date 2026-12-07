@@ -38,5 +38,6 @@ img {
   height: 120px;
   border: 2px solid darkblue;
   border-radius: 50%;
+  float: right;
   
 }
