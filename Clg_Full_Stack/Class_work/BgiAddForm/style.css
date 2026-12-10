@@ -4,7 +4,7 @@
 } */
 
 body {
-  background-color: beige;
+  background-color: rgb(163, 163, 7);
 }
 fieldset {
   background-color: aqua;
@@ -30,7 +30,7 @@ fieldset {
   border-color: #0056b3;
 }
 .button:hover {
- background-color: #0056b3;
+ background-color: #1486ff;
 }
 legend{
     color: rgb(85, 6, 241);
