@@ -220,3 +220,74 @@ function greet(name = "Muskan") {
 }
 greet();
 greet("Rahul");
+
+
+console.log("find greatest no");
+
+function greaterNo(a,b,c)
+{
+    if(a>b && a>c)
+    {
+        return a;
+    }
+    else if(b>a && b>c)
+    {
+        return b;
+    }
+    else
+    {
+        return c;
+    }
+    
+}
+console.log(greaterNo(20,45,30) + " is a greatest no");
+
+console.log("8. Arrays in java");
+let fruits = ["apple", "banana", "papaya"];
+console.log(fruits);
+
+console.log("array indexing");
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+
+console.log("array method");
+fruits.push("mango");
+console.log(fruits);
+fruits.pop()
+console.log(fruits);
+
+console.log("array using loop");
+for(let i=0; i<fruits.length; i++)
+{
+    console.log(fruits[i]);
+}
+
+console.log("for of loop");
+for(num of fruits)
+{
+    console.log(num);
+}
+
+console.log("map,filters,reduce");
+let arr = [1, 2, 3];
+let result1 = arr.map(num => num * 2);
+console.log(result1);
+
+let arr1 = [1, 2, 3, 4, 5];
+let result2 = arr1.filter(num => num % 2 == 0);
+console.log(result2);
+
+let arr3 = [10, 20, 30];
+let sum = arr3.reduce((total, num) => total + num, 0);
+console.log(sum);
+
+
+
+
+
+
+
+
+
+
