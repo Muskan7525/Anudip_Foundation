@@ -139,3 +139,84 @@ while(i <=10 )
     i++;
 }
 
+console.log("do while loop");
+let j=6;
+do {
+    console.log(j);
+    j++;
+} while(j <= 5);
+
+console.log("break ");
+for(let i = 1; i <= 5; i++) {
+    if(i == 3) {
+        break;
+    }
+    console.log(i);
+}
+console.log("continue");
+for(let i = 1; i <= 5; i++) {
+    if(i == 3) {
+        continue;
+    }
+    console.log(i);
+}
+
+console.log("function in javascript");
+console.log("normal function");
+function greet()
+{
+    console.log("hello muskan");
+}
+greet();
+greet();
+
+// - function → Function keyword
+// - greet → Function name
+// - () → Function call
+// - {} → Function body
+
+console.log("function with parameter");
+function add(a, b) {
+    console.log(a + b);
+}
+add(10, 20);
+add(5, 5);
+
+console.log("return statement");
+function add(a, b) {
+    return a + b;
+}
+let result = add(10, 20);
+console.log(result);
+
+
+// function sub(a,b)
+// {
+    // return a-b;
+// }
+// let res = sub (2,3)
+// console.log(res);
+// 
+
+console.log("function expression");
+const greet1 = function() {
+    console.log("Hello");
+};
+greet1();
+
+console.log("arrow function");
+const add1 = (a,b) => {
+    return a+b;
+};
+console.log(add1(30,40));
+
+console.log("short form of arroww function");
+const addition = (a, b) => a + b;
+console.log(addition(10, 20));
+
+console.log("default parameter");
+function greet(name = "Muskan") {
+    console.log("Hello " + name);
+}
+greet();
+greet("Rahul");
