@@ -1,7 +1,7 @@
 console.log("I m learning javascript");
 console.log("1. Introduction of js");
 
-console.log("2. Variable var, let, const");
+console.log("2. Variable var, let, const in js");
 console.log("var is old way to use ");
 var x = 10;
 console.log(x);
@@ -16,7 +16,7 @@ const pi = 3.14;
 //pi = 4; error
 console.log(pi);
 
-console.log("3. Data Type");
+console.log("3. Data Type in javascript");
 let a = "Hello";
 console.log(typeof a);
 let b = 21;
@@ -161,7 +161,7 @@ for(let i = 1; i <= 5; i++) {
     console.log(i);
 }
 
-console.log("function in javascript");
+console.log("7. function in javascript");
 console.log("normal function");
 function greet()
 {
@@ -283,11 +283,34 @@ let sum = arr3.reduce((total, num) => total + num, 0);
 console.log(sum);
 
 
+//Task 1. 1. Array ke saare elements print karo.
+console.log("Task 1. Array ke saare elements print karo.");
+let ar = [10,20,30];
+for(let i=0; i<ar.length; i++)
+{
+    console.log(ar[i]);
+}
 
+//Task 2. 2. Array ke elements ka sum nikalo
+console.log("Task 2. Array ke elements ka sum nikalo");
+let ar1 = [10,20,30];
+let sum1 = 0;
+for(let i=0; i<ar1.length; i++)
+{
+    sum1 += ar1[i];
+}
+console.log(sum);
 
+//Task 3. 3.Array mein largest number find karo
+console.log("Task 3. Array mein largest number find karo");
+let ar2 = [10,20,30];
+let max = ar2[0];
+for(let i = 1; i < ar2.length; i++) {
+    if(ar2[i] > max) {
+        max = ar2[i];
+    }
+}
+console.log(max);
 
-
-
-
-
+console.log("9. Strings in Javascript");
 
