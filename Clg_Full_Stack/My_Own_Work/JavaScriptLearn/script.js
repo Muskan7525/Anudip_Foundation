@@ -313,4 +313,116 @@ for(let i = 1; i < ar2.length; i++) {
 console.log(max);
 
 console.log("9. Strings in Javascript");
+let name1 = "Muskan";
+let city = "  Bhopal  ";
+console.log(name1);
+console.log(city);
+
+console.log("String length");
+console.log(name1.length);
+
+console.log("Access Characters");
+console.log(name1[0]);
+console.log(name1[1]);
+
+console.log("imp str mrthod");
+console.log(city.toUpperCase());
+console.log(city.toLowerCase());
+console.log(city.trim());
+console.log(city.includes("Madhya Pradesh"));
+console.log(city.slice(3,5));
+console.log(city.replace("Bhopal", "Indore"));
+console.log(city.split(" "));
+
+console.log();
+let str = "JavaScript";
+console.log(str.length);
+for(let i=str.length-1; i>=0; i--)
+{
+    console.log(str[i]);
+}
+console.log(str.includes("Script"));
+
+console.log("10. Object in javascript");
+console.log("object creation");
+let student1 = {
+    name: "Muskan",
+    age: 20,
+    branch: "CSE",
+    marks: 95
+};
+console.log(student1);
+
+console.log("there are two method to access values of an object");
+console.log("a. Dot . notation");
+console.log(student1.name);
+console.log(student1.age);
+
+console.log("b. bracket notation");
+console.log(student1["branch"]);
+console.log(student1["marks"]);
+
+console.log("chnage the value of an object");
+student1.age = 21;
+console.log(student1.age);
+
+console.log("add new property");
+student1.city = "Bhopal";
+console.log(student1);
+
+console.log("delete property");
+delete student1.marks;
+console.log(student1);
+
+console.log("Object ke andr function(method)");
+let stu = {
+    name: "Misty",
+    greet: function()
+    {
+        console.log("hello " + this.name);
+    }
+};
+stu.greet();
+
+console.log("object loop");
+let stu1 = {
+    name : "astha",
+    age : 20,
+    branch : "CSE"
+};
+for(let key in stu1)
+{
+    console.log(key,stu1[key]);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
