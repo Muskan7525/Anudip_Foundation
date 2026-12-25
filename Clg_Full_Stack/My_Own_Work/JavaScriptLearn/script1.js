@@ -36,5 +36,13 @@ console.log(res2);
 
 let res3 = arr1.reduce((total, sum) => total+sum, 0)
 console.log(res3);
- 
+
+
+console.log("12. ES6 concepts");
+console.log("template literal");
+let name = "muskan";
+let age = 21;
+console.log(`my name is ${name} and my age is ${age}`);
+
+
 

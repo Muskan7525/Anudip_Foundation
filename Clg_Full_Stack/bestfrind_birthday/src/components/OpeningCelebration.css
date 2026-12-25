@@ -1,0 +1,117 @@
+
+.celebration-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  overflow: hidden;
+  pointer-events: none;
+  background: rgba(35, 8, 25, 0.88);
+  animation: partyFade 8s forwards;
+}
+
+.celebration-screen h1 {
+  position: absolute;
+  top: 10%;
+  width: 100%;
+  text-align: center;
+  color: #ffd98a;
+  font-size: clamp(26px, 5vw, 52px);
+  text-shadow: 0 0 20px #ff4c91;
+  animation: titleGlow 1s infinite alternate;
+}
+
+.celebration-cake {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 100px;
+  animation: cakeBounce 1.5s infinite;
+  text-align: center;
+}
+
+.candles {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  margin-bottom: -12px;
+}
+
+.party-balloon {
+  position: absolute;
+  bottom: -100px;
+  font-size: 50px;
+  animation: balloonFloat 7s linear infinite;
+}
+
+.b1 { left: 8%; animation-delay: 0s; }
+.b2 { left: 28%; animation-delay: 1.5s; }
+.b3 { left: 50%; animation-delay: 3s; }
+.b4 { left: 72%; animation-delay: 2s; }
+.b5 { left: 90%; animation-delay: 4s; }
+
+.party-popper {
+  position: absolute;
+  font-size: 55px;
+  animation: popperMove 1s infinite alternate;
+}
+
+.p1 { left: 10%; top: 45%; }
+.p2 { right: 10%; top: 45%; animation-delay: .4s; }
+.p3 { left: 45%; bottom: 12%; animation-delay: .7s; }
+
+.party-message {
+  position: absolute;
+  top: 72%;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+}
+
+.confetti {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 28px;
+  animation: confettiMove 1s infinite alternate;
+}
+
+.confetti-one { top: 25%; }
+.confetti-two { top: 85%; }
+
+@keyframes balloonFloat {
+  from { transform: translateY(0) rotate(-12deg); }
+  to { transform: translateY(-120vh) rotate(15deg); }
+}
+
+@keyframes cakeBounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, -18px); }
+}
+
+@keyframes titleGlow {
+  from { text-shadow: 0 0 10px #ff4c91; }
+  to { text-shadow: 0 0 30px #ffd98a; }
+}
+
+@keyframes popperMove {
+  from { transform: scale(.8) rotate(-15deg); }
+  to { transform: scale(1.2) rotate(15deg); }
+}
+
+@keyframes confettiMove {
+  from { transform: translateY(0); }
+  to { transform: translateY(25px); }
+}
+
+@keyframes partyFade {
+  0%, 75% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration-screen * {
+    animation-duration: 0.01ms !important;
+  }
+}

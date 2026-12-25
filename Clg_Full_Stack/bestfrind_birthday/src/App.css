@@ -1,0 +1,775 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  font-family: "Poppins", sans-serif;
+  color: #f9e9dd;
+  background: #260b17;
+  font-synthesis: none;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #260b17;
+}
+
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+
+.topbar {
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #310e1c;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.brand,
+.top-link {
+  color: #f4d9b2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.lock-screen,
+.welcome {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+  background: radial-gradient(ellipse at center, #65243b, #260b17 75%);
+  position: relative;
+  overflow: hidden;
+}
+
+.stars {
+  color: #edcf91;
+  letter-spacing: 9px;
+  font-size: 23px;
+  margin-bottom: 35px;
+  animation: sparkle 3s infinite alternate;
+}
+
+@keyframes sparkle {
+  to {
+    opacity: 0.45;
+    transform: scale(1.08);
+  }
+}
+
+.lock-card {
+  width: min(100%, 420px);
+  padding: 40px 30px;
+  background: #f4e9d9;
+  color: #56283a;
+  border-radius: 12px;
+  box-shadow: 0 15px 60px #0005;
+}
+
+.small-label {
+  color: #d8b77d;
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.lock-card .small-label {
+  color: #9b5b68;
+}
+
+.lock-card h1,
+.welcome h1,
+.final-section h1 {
+  font:
+    500 clamp(35px, 7vw, 58px) "Cormorant Garamond",
+    serif;
+  margin: 15px 0;
+}
+
+.lock-card h1 span,
+.welcome h1 span,
+.final-section h1 span {
+  color: #d68d88;
+}
+
+.script {
+  font:
+    italic 24px "Cormorant Garamond",
+    serif;
+  color: #d5ae78;
+}
+
+.lock-icon {
+  font-size: 50px;
+  margin: 20px;
+}
+
+.lock-card h3 {
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: #bda5a1;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.lock-card .muted {
+  color: #987d78;
+}
+
+.lock-card input {
+  width: 100%;
+  padding: 14px;
+  margin: 22px 0 12px;
+  border: 1px solid #dfc6b1;
+  background: white;
+  color: #56283a;
+  border-radius: 7px;
+  text-align: center;
+  letter-spacing: 5px;
+  outline-color: #b67b72;
+}
+
+.gold-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #e6c68e, #bb8b52);
+  color: #35131f;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.gold-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #cba46a44;
+}
+
+.tiny-hearts {
+  margin-top: 25px;
+  color: #b66d78;
+}
+
+.error {
+  color: #bb3e54;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.bottom-note {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #d5ae78;
+}
+
+.welcome {
+  min-height: 90vh;
+}
+
+.welcome .script {
+  margin-bottom: 25px;
+}
+
+.welcome-text {
+  max-width: 390px;
+  color: #d9c0b8;
+  line-height: 2;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.scroll-hint {
+  margin-top: 65px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #caa77c;
+}
+
+.section {
+  padding: 95px 8%;
+  text-align: center;
+  background: #2c0d1a;
+}
+
+.section h2,
+.music-section h2,
+.constellation h2 {
+  font:
+    500 clamp(30px, 5vw, 44px) "Cormorant Garamond",
+    serif;
+  margin: 15px 0;
+}
+
+.section h2 span,
+.music-section h2 span {
+  color: #d8ae79;
+}
+
+.balloons-section {
+  background: #48182b;
+}
+
+.balloon-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.balloon {
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: float 3s ease-in-out infinite alternate;
+}
+
+.balloon:nth-child(even) {
+  animation-delay: 0.8s;
+}
+
+.balloon span {
+  font-size: 65px;
+  filter: drop-shadow(0 8px 8px #0004);
+}
+.balloon small {
+  color: #e5c18e;
+  font-size: 15px;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-18px);
+  }
+}
+
+.gallery-section {
+  background: #f0e5d5;
+  color: #572b3c;
+}
+
+.gallery-section .muted {
+  color: #947a76;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.photo-card {
+  background: white;
+  padding: 10px 10px 18px;
+  border: 0;
+  box-shadow: 0 8px 25px #4d253018;
+  transform: rotate(-2deg);
+  transition: 0.3s;
+}
+
+.photo-card:nth-child(even) {
+  transform: rotate(2deg);
+}
+.photo-card:hover {
+  transform: translateY(-8px) rotate(0);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.photo-card span {
+  display: block;
+  margin-top: 12px;
+  font:
+    italic 19px "Cormorant Garamond",
+    serif;
+  color: #71394a;
+}
+
+.video-card {
+  max-width: 550px;
+  margin: 55px auto 0;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+}
+
+.video-card h3 {
+  margin: 12px 0 20px;
+}
+
+.video-card video {
+  width: 100%;
+  max-height: 350px;
+  border-radius: 8px;
+  background: #240a16;
+}
+
+.letter-section {
+  background: #36101f;
+}
+
+.envelope {
+  max-width: 400px;
+  margin: 35px auto;
+  padding: 35px 20px;
+  border: 1px solid #98704d;
+  border-radius: 10px;
+  background: #f0e5d5;
+  color: #60364a;
+  cursor: pointer;
+}
+
+.envelope-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+.envelope h3 {
+  font:
+    italic 23px "Cormorant Garamond",
+    serif;
+  margin-bottom: 20px;
+}
+
+.outline-btn {
+  border: 1px solid #b88b66;
+  color: #71485a;
+  background: transparent;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.letter-paper {
+  max-width: 550px;
+  margin: 25px auto;
+  background: #f4ead9;
+  color: #60414a;
+  padding: 40px;
+  text-align: left;
+  border-radius: 5px;
+  line-height: 2;
+  box-shadow: 0 10px 35px #0003;
+  animation: appear 0.5s ease;
+}
+
+.letter-paper p {
+  font-size: 13px;
+}
+.letter-paper .script {
+  color: #9e5a68;
+  margin-bottom: 18px;
+}
+.signature {
+  text-align: right;
+  margin-top: 20px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.music-section {
+  text-align: center;
+  padding: 80px 8%;
+  background: #48182b;
+}
+
+.music-card {
+  max-width: 450px;
+  margin: 30px auto 0;
+  background: #f1e4d3;
+  color: #60364a;
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+}
+
+.music-art {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  background: #692b45;
+  color: #f1d4a5;
+  border-radius: 12px;
+  font-size: 40px;
+}
+
+.music-card p {
+  font-size: 12px;
+  margin: 5px 0;
+}
+.music-card audio {
+  width: 100%;
+  height: 35px;
+}
+
+.story-section {
+  background: #f0e5d5;
+  color: #572b3c;
+}
+.story-section .small-label {
+  color: #a36e5d;
+}
+
+.timeline {
+  max-width: 600px;
+  margin: 45px auto 0;
+  text-align: left;
+  border-left: 2px solid #bd8b78;
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 20px;
+  margin-bottom: 22px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px #4d253010;
+}
+
+.timeline-item::before {
+  content: "♥";
+  position: absolute;
+  left: -39px;
+  top: 22px;
+  color: #a95c68;
+  background: #f0e5d5;
+}
+
+.timeline-item span {
+  color: #a45c68;
+  font-size: 12px;
+}
+.timeline-item h3 {
+  margin: 8px 0;
+  font:
+    600 21px "Cormorant Garamond",
+    serif;
+}
+.timeline-item p {
+  font-size: 12px;
+  color: #8d7771;
+}
+
+.constellation {
+  text-align: center;
+  padding: 90px 20px;
+  background: radial-gradient(circle, #522039, #160712);
+}
+
+.constellation p:not(.small-label) {
+  color: #c7a9a2;
+  font-size: 13px;
+}
+
+.star-map {
+  position: relative;
+  width: min(100%, 350px);
+  height: 220px;
+  margin: 25px auto 0;
+  color: #f2d7a3;
+}
+
+.star-map span {
+  position: absolute;
+  font-size: 22px;
+}
+.star-map span:nth-child(1) {
+  top: 20%;
+  left: 10%;
+}
+.star-map span:nth-child(2) {
+  top: 5%;
+  left: 40%;
+}
+.star-map span:nth-child(3) {
+  top: 35%;
+  right: 10%;
+}
+.star-map span:nth-child(4) {
+  bottom: 15%;
+  left: 20%;
+}
+.star-map span:nth-child(5) {
+  bottom: 5%;
+  right: 30%;
+}
+.star-map span:nth-child(6) {
+  top: 55%;
+  left: 50%;
+}
+.star-map svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.gifts-section {
+  background: #48182b;
+}
+
+.gift-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.gift {
+  width: 120px;
+  padding: 22px 10px;
+  border: 1px solid #a37a65;
+  border-radius: 12px;
+  background: #f1e4d3;
+  color: #613449;
+  transition: 0.3s;
+}
+
+.gift:hover {
+  transform: translateY(-8px);
+}
+.gift span {
+  display: block;
+  font-size: 48px;
+}
+.gift small {
+  display: block;
+  margin-top: 10px;
+}
+
+.heart-section {
+  background: #f0e5d5;
+  color: #572b3c;
+}
+.heart-section .muted {
+  color: #927b76;
+}
+.heart-section h3 {
+  margin-top: 25px;
+  color: #a45c68;
+}
+
+.heart-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 55px);
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.heart {
+  height: 55px;
+  border: 1px solid #d7a5a1;
+  background: white;
+  border-radius: 50%;
+  color: #c66a7b;
+  font-size: 27px;
+  transition: 0.3s;
+}
+
+.heart:hover {
+  transform: scale(1.15);
+}
+.heart.collected {
+  background: #f9d5d8;
+}
+.success-message {
+  margin-top: 25px;
+  color: #a45c68;
+}
+
+.final-section {
+  padding: 110px 20px;
+  text-align: center;
+  background: radial-gradient(circle, #64253e, #250a17);
+}
+
+.final-section p:not(.small-label) {
+  max-width: 430px;
+  margin: 20px auto 30px;
+  color: #d7bdb5;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.hug {
+  font:
+    italic 27px "Cormorant Garamond",
+    serif;
+  margin-top: 25px;
+}
+
+footer {
+  background: #180710;
+  padding: 25px;
+  text-align: center;
+  color: #d7b77f;
+  font-size: 12px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: #12050cdd;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal-card,
+.gift-modal {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 15px;
+  background: #f2e6d7;
+  color: #5b3042;
+  text-align: center;
+  animation: appear 0.3s ease;
+}
+
+.modal-card img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.modal-card h2,
+.gift-modal h2 {
+  font:
+    600 28px "Cormorant Garamond",
+    serif;
+  margin: 15px 0;
+}
+
+.modal-card p,
+.gift-modal p {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: 0;
+  background: none;
+  color: #71394a;
+  font-size: 30px;
+}
+
+.gift-emoji {
+  font-size: 75px;
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 70px 6%;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+  }
+  .photo-card img {
+    height: 145px;
+  }
+  .balloon-grid {
+    gap: 20px;
+  }
+  .balloon span {
+    font-size: 52px;
+  }
+  .music-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .music-card > div:last-child {
+    width: 100%;
+  }
+  .letter-paper {
+    padding: 25px;
+  }
+  .heart-grid {
+    grid-template-columns: repeat(5, 45px);
+    gap: 10px;
+  }
+  .heart {
+    height: 45px;
+    font-size: 23px;
+  }
+}
+.photo-card {
+  overflow: hidden;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  display: block;
+  background: #1b1420;
+}
+/* Memory Balloon Images */
+.balloon {
+  width: 150px;
+  height: 190px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.balloon img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.balloon span {
+  font-size: 35px;
+}
