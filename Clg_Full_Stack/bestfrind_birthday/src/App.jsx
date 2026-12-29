@@ -281,7 +281,7 @@ function App() {
               <br />
               <br />
               Who knew that two girls from the same college and same class would
-              become friends at coaching!
+              become friends at coaching!!!
               <br />
               <br />
               Our friendship started in 2024, and I'm so grateful that we met.
